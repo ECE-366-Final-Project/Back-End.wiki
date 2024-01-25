@@ -44,5 +44,7 @@ framework.]
 
 ***
 
-**Note for Future Developers**
-[ADD ANYTHING ELSE HERE]
+**Quicklinks for Libraries in Use**
+
+> *
+
