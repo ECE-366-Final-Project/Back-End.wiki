@@ -21,7 +21,10 @@ Examples:
 > * _Update README with installation instructions_
 > * _Remove obsolete code_
 > * _Refactor database queries for improved performance_
-> * _Merge pull request #123: Implement search functionality_
+> * _Merge pull request #123: Implement search functionality
+
+Template:
+> [{Make:Create:Added:Changed}] [What you Changed] 
 
 ***
 
@@ -32,8 +35,9 @@ When creating branch names for the Cooper Casino backend, follow these guideline
 > * **Use lowercase letters and hyphens**: Separate words in branch names with hyphens for improved readability.
 > * **Include relevant information**: If the branch relates to a specific task, include a task or issue reference in the branch name.
 > * **Make it short**: Limit the branch name to consist of only one to two words.
+> * **Commit Name Root**: user branch - user, feature branch - feature, bug fix - fix. These should have issues attached to them.
 
 Examples:
-> * _Back-End/user-authentication_
-> * _Back-End/issue-123_
-> * _Back-End/database-optimization_
+> * _feature/user-authentication_
+> * _user/laniw/issue-123_
+> * _/user/secureshellprotocol/fix/database-optimization_
