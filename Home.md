@@ -1,6 +1,6 @@
 # Welcome to the Back-End wiki!
 
-## Cooper Casino's game logic and database connections.
+## Cooper Casino's Game Logic and Database Connections
 
 App Name : Cooper Casino
 
@@ -13,7 +13,7 @@ Lani Wang : (Frontend : January 2024 - Present)
 GitHub Organization URL : https://github.com/ECE-366-Final-Project
 
 ***
-**About this file**\
+**About This File**\
 This file gives an overview, setup instructions, and background information about the backend of Cooper Casino. If you are a development team member, please keep this file updated.
 
 **Note: If you make any changes to the backend that affect how the code runs in this Git repository, list those dependencies in this file. All developers must ensure that the instructions in this file are enough for a new developer to get a working copy of the latest code in this repository without needing help from others.**
@@ -37,7 +37,7 @@ framework.]
 [ADD A BLURB SUMMARIZING THIS PROCESS HERE]
 
 ***
-**Clone the repository:**
+**Clone the Repository:**
 
 [ADD OTHER STEPS HERE]
 
