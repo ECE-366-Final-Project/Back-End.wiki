@@ -34,7 +34,8 @@ framework.]
 ***
 
 **Setup Instructions**
-[ADD A BLURB SUMMARIZING THIS PROCESS HERE]
+We recommend and currently only support running in x86_64 GNU/Linux environments, including WSL for Linux.  
+This project requires [Docker](https://docs.docker.com/engine/install/), [Docker Compose](https://docs.docker.com/compose/install/) and [Maven](https://maven.apache.org/install.html) to be installed.  
 
 ***
 **Clone the Repository:**
